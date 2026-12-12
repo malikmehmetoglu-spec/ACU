@@ -305,12 +305,19 @@
   },
   "ACU-00119-SYR-ERC-HMS-DS-03": {
    "name": "الانتماء والمشاركة والشعور بالمواطنة",
-   "updatedAt": 1797061302869,
+   "updatedAt": 1797061316074,
    "by": "المدير الإعلامي",
-   "link": "https://drive.google.com/open?id=1zQyOVdRBoj6zh__yF4BgvvYeHrX50mff&usp=drive_fs"
+   "link": "https://drive.google.com/open?id=1zQyOVdRBoj6zh__yF4BgvvYeHrX50mff&usp=drive_fs",
+   "date": "2026-12-01"
   }
  },
  "log": [
+  {
+   "id": "ACU-00119-SYR-ERC-HMS-DS-03",
+   "label": "تاريخ: الانتماء والمشاركة والشعور بالمواطنة",
+   "by": "المدير الإعلامي",
+   "at": 1797061316074
+  },
   {
    "id": "ACU-00119-SYR-ERC-HMS-DS-03",
    "label": "رابط: الانتماء والمشاركة والشعور بالمواطنة",
@@ -664,12 +671,6 @@
    "label": "تسمية: التنوع واقع… فكيف نديره؟",
    "by": "المدير الإعلامي",
    "at": 1795681084842
-  },
-  {
-   "id": "ACU-00119-SYR-ERC-XXX-RL-05",
-   "label": "عنوان: تدريب المساءلة والمشاركة المجتمعية",
-   "by": "المدير الإعلامي",
-   "at": 1795681046147
   }
  ]
 }
